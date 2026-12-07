@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261206183124 +0800">
+<tv date="20261207025956 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -687,6 +687,9 @@
 	<programme channel="CCTV-1" start="20261207012600 +0800" stop="20261207015600 +0800">
 		<title lang="zh">本草流芳：芍药</title>
 	</programme>
+	<programme channel="CCTV-1" start="20261207012600 +0800" stop="20261207015600 +0800">
+		<title lang="zh">本草流芳：芍药</title>
+	</programme>
 	<programme channel="CCTV-1" start="20261207015600 +0800" stop="20261207022600 +0800">
 		<title lang="zh">晚间新闻</title>
 	</programme>
@@ -747,9 +750,6 @@
 	<programme channel="CCTV-1" start="20261207130800 +0800" stop="20261207135600 +0800">
 		<title lang="zh">重器(10)</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261207130800 +0800" stop="20261207135600 +0800">
-		<title lang="zh">重器(10)</title>
-	</programme>
 	<programme channel="CCTV-1" start="20261207135600 +0800" stop="20261207144300 +0800">
 		<title lang="zh">重器(11)</title>
 	</programme>
@@ -806,6 +806,9 @@
 	</programme>
 	<programme channel="CCTV-1" start="20261207233500 +0800" stop="20261208011600 +0800">
 		<title lang="zh">山水间的家Ⅴ(3)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208011600 +0800" stop="20261208020000 +0800">
+		<title lang="zh">生活圈</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261208011600 +0800" stop="20261208020000 +0800">
 		<title lang="zh">生活圈</title>
@@ -872,5 +875,68 @@
 	</programme>
 	<programme channel="CCTV-1" start="20261208130800 +0800" stop="20261208135600 +0800">
 		<title lang="zh">重器(15)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208135600 +0800" stop="20261208144200 +0800">
+		<title lang="zh">重器(16)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208144200 +0800" stop="20261208152900 +0800">
+		<title lang="zh">重器(17)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208152900 +0800" stop="20261208161800 +0800">
+		<title lang="zh">重器(18)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208161800 +0800" stop="20261208170700 +0800">
+		<title lang="zh">重器(19)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208170700 +0800" stop="20261208172600 +0800">
+		<title lang="zh">第一动画乐园</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208172600 +0800" stop="20261208173700 +0800">
+		<title lang="zh">千秋诗颂</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208173700 +0800" stop="20261208181900 +0800">
+		<title lang="zh">生活圈</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208181900 +0800" stop="20261208185000 +0800">
+		<title lang="zh">农耕探文明(11)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208185000 +0800" stop="20261208190000 +0800">
+		<title lang="zh">秘境之眼</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208190000 +0800" stop="20261208193200 +0800">
+		<title lang="zh">新闻联播</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208193200 +0800" stop="20261208193900 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208193900 +0800" stop="20261208200200 +0800">
+		<title lang="zh">焦点访谈</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208200200 +0800" stop="20261208200700 +0800">
+		<title lang="zh">前情提要：多喜一家人(27)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208200700 +0800" stop="20261208205900 +0800">
+		<title lang="zh">多喜一家人(27)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208205900 +0800" stop="20261208210300 +0800">
+		<title lang="zh">前情提要：多喜一家人(28)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208210300 +0800" stop="20261208220000 +0800">
+		<title lang="zh">多喜一家人(28)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208220000 +0800" stop="20261208223600 +0800">
+		<title lang="zh">晚间新闻</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208223600 +0800" stop="20261208233200 +0800">
+		<title lang="zh">布达拉宫(2)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261208233200 +0800" stop="20261209010800 +0800">
+		<title lang="zh">山水间的家Ⅴ(7)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261209010800 +0800" stop="20261209013000 +0800">
+		<title lang="zh">人口</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261209013000 +0800" stop="20261209020000 +0800">
+		<title lang="zh">今日说法</title>
 	</programme>
 </tv>
