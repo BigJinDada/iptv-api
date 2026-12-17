@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261216194656 +0800">
+<tv date="20261217020139 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -696,7 +696,7 @@
 	<programme channel="CCTV-1" start="20261216223700 +0800" stop="20261216230700 +0800">
 		<title lang="zh">牛河梁-3</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261216230700 +0800" stop="20261217004000 +0800">
+	<programme channel="CCTV-1" start="20261216230700 +0800" stop="20261217000000 +0800">
 		<title lang="zh">非遗里的中国(第五季)-青海德令哈篇</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261217004000 +0800" stop="20261217011000 +0800">
@@ -810,82 +810,124 @@
 	<programme channel="CCTV-1" start="20261217223700 +0800" stop="20261217230600 +0800">
 		<title lang="zh">牛河梁-4</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261217230600 +0800" stop="20261218000000 +0800">
+	<programme channel="CCTV-1" start="20261217230600 +0800" stop="20261218004200 +0800">
 		<title lang="zh">非遗里的中国(第五季)-山东济宁篇</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261218000000 +0800" stop="20261218004200 +0800">
-		<title lang="zh">非遗里的中国Ⅴ：山东济宁篇</title>
-	</programme>
 	<programme channel="CCTV-1" start="20261218004200 +0800" stop="20261218011200 +0800">
-		<title lang="zh">今日说法</title>
+		<title lang="zh">今日说法-2026-231</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218011200 +0800" stop="20261218011600 +0800">
-		<title lang="zh">《非遗里的中国》MV</title>
+		<title lang="zh">非遗里的中国-MV</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218011600 +0800" stop="20261218014700 +0800">
 		<title lang="zh">晚间新闻</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218014700 +0800" stop="20261218022900 +0800">
-		<title lang="zh">生活圈</title>
+		<title lang="zh">生活早参考-特别节目(生活圈)2026-346</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261218022900 +0800" stop="20261218024300 +0800">
-		<title lang="zh">中华古树：北京九搂十八杈</title>
-	</programme>
-	<programme channel="CCTV-1" start="20261218024300 +0800" stop="20261218024700 +0800">
-		<title lang="zh">《三餐四季》宣传片</title>
+	<programme channel="CCTV-1" start="20261218022900 +0800" stop="20261218024700 +0800">
+		<title lang="zh">中华古树-北京九搂十八杈(4K)</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218024700 +0800" stop="20261218042000 +0800">
-		<title lang="zh">非遗里的中国Ⅴ：山东济宁篇</title>
+		<title lang="zh">非遗里的中国(第五季)-山东济宁篇</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218042000 +0800" stop="20261218042200 +0800">
-		<title lang="zh">泱泱中华-历史文化街区(1)</title>
+		<title lang="zh">泱泱中华-历史文化街区1</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218042200 +0800" stop="20261218045200 +0800">
-		<title lang="zh">今日说法</title>
+		<title lang="zh">今日说法-2026-231</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218045200 +0800" stop="20261218052700 +0800">
 		<title lang="zh">新闻联播</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261218052700 +0800" stop="20261218055900 +0800">
-		<title lang="zh">自然中国：地矿宝藏-秘林探锂</title>
+	<programme channel="CCTV-1" start="20261218052700 +0800" stop="20261218060000 +0800">
+		<title lang="zh">自然中国-地矿宝藏-秘林探锂</title>
 	</programme>
-	<programme channel="CCTV-1" start="20261218055900 +0800" stop="20261218060000 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-1" start="20261218060000 +0800" stop="20261218070000 +0800">
-		<title lang="zh">朝闻天下</title>
-	</programme>
-	<programme channel="CCTV-1" start="20261218070000 +0800" stop="20261218070100 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
-	</programme>
-	<programme channel="CCTV-1" start="20261218070100 +0800" stop="20261218083600 +0800">
+	<programme channel="CCTV-1" start="20261218060000 +0800" stop="20261218083600 +0800">
 		<title lang="zh">朝闻天下</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218083600 +0800" stop="20261218092200 +0800">
-		<title lang="zh">生活圈</title>
+		<title lang="zh">生活早参考-特别节目(生活圈)2026-347</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218092200 +0800" stop="20261218101300 +0800">
-		<title lang="zh">此刻的生活(3)</title>
+		<title lang="zh">此刻的生活3/30</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218101300 +0800" stop="20261218110200 +0800">
-		<title lang="zh">此刻的生活(4)</title>
+		<title lang="zh">此刻的生活4/30</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218110200 +0800" stop="20261218114800 +0800">
-		<title lang="zh">此刻的生活(5)</title>
+		<title lang="zh">此刻的生活5/30</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218114800 +0800" stop="20261218115300 +0800">
-		<title lang="zh">《非遗里的中国》MV</title>
+		<title lang="zh">非遗里的中国-MV</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218115300 +0800" stop="20261218120000 +0800">
-		<title lang="zh">秘境之眼</title>
+		<title lang="zh">秘境之眼-2026-317</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218120000 +0800" stop="20261218123400 +0800">
 		<title lang="zh">新闻30分</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218123400 +0800" stop="20261218130700 +0800">
-		<title lang="zh">今日说法</title>
+		<title lang="zh">今日说法-2026-232</title>
 	</programme>
 	<programme channel="CCTV-1" start="20261218130700 +0800" stop="20261218135400 +0800">
-		<title lang="zh">小城大事(8)</title>
+		<title lang="zh">小城大事8/40</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218135400 +0800" stop="20261218144000 +0800">
+		<title lang="zh">小城大事9/40</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218144000 +0800" stop="20261218152700 +0800">
+		<title lang="zh">小城大事10/40</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218152700 +0800" stop="20261218161600 +0800">
+		<title lang="zh">小城大事11/40</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218161600 +0800" stop="20261218170600 +0800">
+		<title lang="zh">小城大事12/40</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218170600 +0800" stop="20261218174800 +0800">
+		<title lang="zh">生活早参考-特别节目(生活圈)2026-347</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218174800 +0800" stop="20261218181900 +0800">
+		<title lang="zh">国家荣光-2026-35</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218181900 +0800" stop="20261218185000 +0800">
+		<title lang="zh">农耕探文明-2026-19</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218185000 +0800" stop="20261218190000 +0800">
+		<title lang="zh">秘境之眼-2026-345</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218190000 +0800" stop="20261218193100 +0800">
+		<title lang="zh">新闻联播</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218193100 +0800" stop="20261218193900 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218193900 +0800" stop="20261218200700 +0800">
+		<title lang="zh">焦点访谈</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218200700 +0800" stop="20261218220000 +0800">
+		<title lang="zh">宗师列传·先秦诸子传-庄子</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218220000 +0800" stop="20261218223700 +0800">
+		<title lang="zh">晚间新闻</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218223700 +0800" stop="20261218230600 +0800">
+		<title lang="zh">牛河梁-5</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261218230600 +0800" stop="20261219000000 +0800">
+		<title lang="zh">非遗里的中国(第五季)-兵团篇</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261219000000 +0800" stop="20261219004000 +0800">
+		<title lang="zh">非遗里的中国Ⅴ：兵团篇</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261219004000 +0800" stop="20261219011000 +0800">
+		<title lang="zh">今日说法</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261219011000 +0800" stop="20261219011500 +0800">
+		<title lang="zh">《三餐四季》宣传片</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261219011500 +0800" stop="20261219014700 +0800">
+		<title lang="zh">晚间新闻</title>
 	</programme>
 </tv>
