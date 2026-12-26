@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261226020108 +0800">
+<tv date="20261226160108 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -800,5 +800,65 @@
 	</programme>
 	<programme channel="CCTV-1" start="20261228010800 +0800" stop="20261228015200 +0800">
 		<title lang="zh">生活圈精编</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228015200 +0800" stop="20261228020200 +0800">
+		<title lang="zh">中华古树：贡山秃杉古树群</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228020200 +0800" stop="20261228023400 +0800">
+		<title lang="zh">晚间新闻</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228023400 +0800" stop="20261228023800 +0800">
+		<title lang="zh">《非遗里的中国》MV</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228023800 +0800" stop="20261228024500 +0800">
+		<title lang="zh">《三餐四季》宣传片</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228024500 +0800" stop="20261228042000 +0800">
+		<title lang="zh">山水间的家Ⅴ(8)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228042000 +0800" stop="20261228045200 +0800">
+		<title lang="zh">本草流芳：当归</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228045200 +0800" stop="20261228052700 +0800">
+		<title lang="zh">新闻联播</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228052700 +0800" stop="20261228055900 +0800">
+		<title lang="zh">农耕探文明(1)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228055900 +0800" stop="20261228060000 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228060000 +0800" stop="20261228070000 +0800">
+		<title lang="zh">朝闻天下</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228070000 +0800" stop="20261228070100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228070100 +0800" stop="20261228083600 +0800">
+		<title lang="zh">朝闻天下</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228083600 +0800" stop="20261228092200 +0800">
+		<title lang="zh">生活圈</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228092200 +0800" stop="20261228101200 +0800">
+		<title lang="zh">家业(3)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228101200 +0800" stop="20261228110200 +0800">
+		<title lang="zh">家业(4)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228110200 +0800" stop="20261228115300 +0800">
+		<title lang="zh">家业(5)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228115300 +0800" stop="20261228120000 +0800">
+		<title lang="zh">秘境之眼</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228120000 +0800" stop="20261228123400 +0800">
+		<title lang="zh">新闻30分</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228123400 +0800" stop="20261228130900 +0800">
+		<title lang="zh">今日说法</title>
+	</programme>
+	<programme channel="CCTV-1" start="20261228130900 +0800" stop="20261228135700 +0800">
+		<title lang="zh">心诉(2)</title>
 	</programme>
 </tv>
